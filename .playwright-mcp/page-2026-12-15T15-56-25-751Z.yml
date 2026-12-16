@@ -1,0 +1,470 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - navigation [ref=e6]:
+      - link [ref=e8] [cursor=pointer]:
+        - /url: /
+      - search [ref=e13]:
+        - generic [ref=e14]:
+          - button "Photos" [ref=e16] [cursor=pointer]
+          - searchbox "Search for free photos" [ref=e24]: maldives resort
+          - button [ref=e26] [cursor=pointer]
+      - generic [ref=e30]:
+        - link "Explore" [ref=e32] [cursor=pointer]:
+          - /url: /discover/
+        - link "License" [ref=e36] [cursor=pointer]:
+          - /url: /license/
+        - button [ref=e39] [cursor=pointer]
+        - button "Join" [ref=e42] [cursor=pointer]
+    - main [ref=e45]:
+      - generic [ref=e46]:
+        - generic [ref=e50]:
+          - paragraph [ref=e52] [cursor=pointer]: Any
+          - paragraph [ref=e57] [cursor=pointer]: Horizontal
+          - paragraph [ref=e62] [cursor=pointer]: Vertical
+          - paragraph [ref=e67] [cursor=pointer]: Square
+        - generic [ref=e71]:
+          - paragraph [ref=e73] [cursor=pointer]: Any
+          - paragraph [ref=e75] [cursor=pointer]: "0"
+          - paragraph [ref=e80] [cursor=pointer]: "1"
+          - paragraph [ref=e85] [cursor=pointer]: "2"
+          - paragraph [ref=e90] [cursor=pointer]: 3+
+        - generic [ref=e94]:
+          - paragraph [ref=e96] [cursor=pointer]: Any
+          - paragraph [ref=e101] [cursor=pointer]: Baby
+          - paragraph [ref=e106] [cursor=pointer]: Child
+          - paragraph [ref=e111] [cursor=pointer]: Teenager
+          - paragraph [ref=e116] [cursor=pointer]: Adult
+          - paragraph [ref=e121] [cursor=pointer]: Senior adult
+        - generic [ref=e124]:
+          - generic [ref=e125]:
+            - generic [ref=e126] [cursor=pointer]
+            - slider [ref=e128] [cursor=pointer]
+            - slider [ref=e129] [cursor=pointer]
+          - generic [ref=e130]:
+            - generic [ref=e131]:
+              - paragraph [ref=e132]: Minimum
+              - paragraph [ref=e133]: 1,080px
+            - generic [ref=e134]:
+              - paragraph [ref=e135]: Maximum
+              - paragraph [ref=e136]: 20,000px+
+        - generic [ref=e139]:
+          - generic [ref=e140]:
+            - generic [ref=e141] [cursor=pointer]
+            - slider [ref=e143] [cursor=pointer]
+            - slider [ref=e144] [cursor=pointer]
+          - generic [ref=e145]:
+            - generic [ref=e146]:
+              - paragraph [ref=e147]: Minimum
+              - paragraph [ref=e148]: 1,080px
+            - generic [ref=e149]:
+              - paragraph [ref=e150]: Maximum
+              - paragraph [ref=e151]: 20,000px+
+        - generic [ref=e155]:
+          - button [ref=e156] [cursor=pointer]:
+            - textbox [ref=e162]:
+              - /placeholder: Enter hex code
+          - button [ref=e165] [cursor=pointer]:
+            - textbox [ref=e171]: "#000000"
+        - generic [ref=e175]:
+          - paragraph [ref=e177] [cursor=pointer]: Any
+          - paragraph [ref=e182] [cursor=pointer]: Last 24 hours
+          - paragraph [ref=e187] [cursor=pointer]: Last week
+          - paragraph [ref=e192] [cursor=pointer]: Last month
+          - paragraph [ref=e197] [cursor=pointer]: Last year
+        - main "main-content" [ref=e198]:
+          - generic [ref=e199]:
+            - heading "Free Maldives Resort Photos" [level=1] [ref=e202]
+            - generic [ref=e205]:
+              - link "Photos 37.9K" [ref=e207] [cursor=pointer]:
+                - /url: /search/maldives%20resort/
+                - text: Photos
+                - generic [ref=e208]: 37.9K
+              - link "Videos 14.2K" [ref=e209] [cursor=pointer]:
+                - /url: /search/videos/maldives%20resort/
+                - text: Videos
+                - generic [ref=e210]: 14.2K
+              - link "Users 976" [ref=e211] [cursor=pointer]:
+                - /url: /search/users/maldives%20resort/
+                - text: Users
+                - generic [ref=e212]: "976"
+            - generic [ref=e214]:
+              - button "Filters" [ref=e216] [cursor=pointer]
+              - separator [ref=e223]
+              - generic [ref=e227]:
+                - link [ref=e229] [cursor=pointer]:
+                  - /url: /search/maldives/
+                  - img "maldives" [ref=e230]
+                  - generic [ref=e231]:
+                    - paragraph [ref=e232]: maldives
+                    - paragraph [ref=e233]: 5K
+                - link [ref=e234] [cursor=pointer]:
+                  - /url: /search/maldives%20beach/
+                  - img "maldives beach" [ref=e235]
+                  - generic [ref=e236]:
+                    - paragraph [ref=e237]: maldives beach
+                    - paragraph [ref=e238]: 175K
+                - link [ref=e239] [cursor=pointer]:
+                  - /url: /search/beach%20resort/
+                  - img "beach resort" [ref=e240]
+                  - generic [ref=e241]:
+                    - paragraph [ref=e242]: beach resort
+                    - paragraph [ref=e243]: 193K
+                - link [ref=e244] [cursor=pointer]:
+                  - /url: /search/luxury%20resort/
+                  - img "luxury resort" [ref=e245]
+                  - generic [ref=e246]:
+                    - paragraph [ref=e247]: luxury resort
+                    - paragraph [ref=e248]: 229K
+                - link [ref=e249] [cursor=pointer]:
+                  - /url: /search/resorts/
+                  - img "resorts" [ref=e250]
+                  - generic [ref=e251]:
+                    - paragraph [ref=e252]: resorts
+                    - paragraph [ref=e253]: 36K
+                - link [ref=e254] [cursor=pointer]:
+                  - /url: /search/thailand%20beach/
+                  - img "thailand beach" [ref=e255]
+                  - generic [ref=e256]:
+                    - paragraph [ref=e257]: thailand beach
+                    - paragraph [ref=e258]: 184K
+                - link [ref=e259] [cursor=pointer]:
+                  - /url: /search/maldives%20aerial/
+                  - img "maldives aerial" [ref=e260]
+                  - generic [ref=e261]:
+                    - paragraph [ref=e262]: maldives aerial
+                    - paragraph [ref=e263]: 167K
+                - link [ref=e264] [cursor=pointer]:
+                  - /url: /search/santorini%20greece/
+                  - img "santorini greece" [ref=e265]
+                  - generic [ref=e266]:
+                    - paragraph [ref=e267]: santorini greece
+                    - paragraph [ref=e268]: 19K
+                - link [ref=e269] [cursor=pointer]:
+                  - /url: /search/dubai/
+                  - img "dubai" [ref=e270]
+                  - generic [ref=e271]:
+                    - paragraph [ref=e272]: dubai
+                    - paragraph [ref=e273]: 7K
+                - link [ref=e274] [cursor=pointer]:
+                  - /url: /search/bali%20villa/
+                  - img "bali villa" [ref=e275]
+                  - generic [ref=e276]:
+                    - paragraph [ref=e277]: bali villa
+                    - paragraph [ref=e278]: 17K
+                - link [ref=e279] [cursor=pointer]:
+                  - /url: /search/bahamas%20beach/
+                  - img "bahamas beach" [ref=e280]
+                  - generic [ref=e281]:
+                    - paragraph [ref=e282]: bahamas beach
+                    - paragraph [ref=e283]: 10K
+                - link [ref=e284] [cursor=pointer]:
+                  - /url: /search/mauritius%20island/
+                  - img "mauritius island" [ref=e285]
+                  - generic [ref=e286]:
+                    - paragraph [ref=e287]: mauritius island
+                    - paragraph [ref=e288]: 88K
+                - link [ref=e289] [cursor=pointer]:
+                  - /url: /search/resort/
+                  - img "resort" [ref=e290]
+                  - generic [ref=e291]:
+                    - paragraph [ref=e292]: resort
+                    - paragraph [ref=e293]: 37K
+                - link [ref=e294] [cursor=pointer]:
+                  - /url: /search/beach%20holiday/
+                  - img "beach holiday" [ref=e295]
+                  - generic [ref=e296]:
+                    - paragraph [ref=e297]: beach holiday
+                    - paragraph [ref=e298]: 329K
+                - link [ref=e299] [cursor=pointer]:
+                  - /url: /search/luxury%20vacation/
+                  - img "luxury vacation" [ref=e300]
+                  - generic [ref=e301]:
+                    - paragraph [ref=e302]: luxury vacation
+                    - paragraph [ref=e303]: 459K
+                - link [ref=e304] [cursor=pointer]:
+                  - /url: /search/dubai%20city/
+                  - img "dubai city" [ref=e305]
+                  - generic [ref=e306]:
+                    - paragraph [ref=e307]: dubai city
+                    - paragraph [ref=e308]: 704K
+                - img [ref=e309] [cursor=pointer]
+            - generic [ref=e312]:
+              - generic [ref=e314]:
+                - generic [ref=e315]:
+                  - article [ref=e319]:
+                    - link [ref=e320] [cursor=pointer]:
+                      - /url: /photo/grey-dock-2548565/
+                      - img "Free Golden hour view of a wooden deck by the sea in Maldives, with stunning sunset colors. Stock Photo" [ref=e321]
+                  - article [ref=e327]:
+                    - link [ref=e328] [cursor=pointer]:
+                      - /url: /photo/seashore-scenery-3155696/
+                      - img "Free Stunning beachfront resort with overwater bungalows and turquoise waters, perfect for a summer vacation. Stock Photo" [ref=e329]
+                  - article [ref=e335]:
+                    - link [ref=e336] [cursor=pointer]:
+                      - /url: /photo/serene-beachfront-pool-at-ifuru-island-resort-28542403/
+                      - img "Free Relaxing beachfront scene at Ifuru Island, Maldives with palm trees and a pristine pool reflecting the sky. Stock Photo" [ref=e337]
+                  - article [ref=e343]:
+                    - link [ref=e344] [cursor=pointer]:
+                      - /url: /photo/brown-wooden-cottage-on-beach-9149402/
+                      - img "Free Idyllic overwater bungalow surrounded by turquoise waters and palm trees in the Maldives. Stock Photo" [ref=e345]
+                  - article [ref=e351]:
+                    - link [ref=e352] [cursor=pointer]:
+                      - /url: /photo/scenic-overwater-villas-and-speedboat-in-maldives-36661715/
+                      - img "Free Tranquil scene of a speedboat cruising past overwater villas in the Maldives, under a serene sky. Stock Photo" [ref=e353]
+                  - article [ref=e359]:
+                    - link [ref=e360] [cursor=pointer]:
+                      - /url: /photo/aerial-shot-of-a-beach-resort-9215862/
+                      - img "Free Stunning aerial view of a resort over turquoise waters in the Maldives, showcasing luxury villas and crystal-clear sea. Stock Photo" [ref=e361]
+                  - article [ref=e367]:
+                    - link [ref=e368] [cursor=pointer]:
+                      - /url: /photo/aerial-photography-of-houses-1450352/
+                      - img "Free Stunning aerial shot of overwater bungalows on turquoise waters in a tropical paradise. Stock Photo" [ref=e369]
+                - generic [ref=e372]:
+                  - article [ref=e376]:
+                    - link [ref=e377] [cursor=pointer]:
+                      - /url: /photo/tropical-overwater-bungalows-with-heron-39592033/
+                      - img "Free Scenic view of overwater bungalows in a tropical paradise with a heron on the deck. Stock Photo" [ref=e378]
+                  - article [ref=e384]:
+                    - link [ref=e385] [cursor=pointer]:
+                      - /url: /photo/luxurious-overwater-villas-against-clear-blue-sky-35432584/
+                      - img "Free A serene view of tropical overwater villas under a bright, clear sky. Stock Photo" [ref=e386]
+                  - article [ref=e392]:
+                    - link [ref=e393] [cursor=pointer]:
+                      - /url: /photo/beach-huts-on-water-9394274/
+                      - img "Free Overwater bungalows with thatched roofs on a turquoise ocean, under a clear blue sky in the Maldives. Stock Photo" [ref=e394]
+                  - article [ref=e400]:
+                    - link [ref=e401] [cursor=pointer]:
+                      - /url: /photo/aerial-view-of-a-tropical-island-resort-on-turquoise-ocean-16064677/
+                      - img "Free Stunning aerial view of Maldives island resort surrounded by turquoise ocean water and coral reefs. Stock Photo" [ref=e402]
+                  - article [ref=e408]:
+                    - link [ref=e409] [cursor=pointer]:
+                      - /url: /photo/wooden-cottage-on-sea-6934/
+                      - img "Free Scenic view of overwater bungalows on a tropical lagoon, perfect for a serene getaway. Stock Photo" [ref=e410]
+                  - article [ref=e416]:
+                    - link [ref=e417] [cursor=pointer]:
+                      - /url: /photo/brown-wooden-beach-lounge-chairs-on-beach-9394269/
+                      - img "Free Idyllic view of overwater bungalows in the Maldives, perfect for travel and relaxation. Stock Photo" [ref=e418]
+                - generic [ref=e421]:
+                  - generic [ref=e423]:
+                    - generic [ref=e425]:
+                      - link [ref=e426] [cursor=pointer]:
+                        - /url: https://www.canva.com/signup?referrer=pexels&utm_source=pexels&utm_medium=partner&utm_campaign=aigc_pexelscampaign&signupRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgbWFsZGl2ZXMgcmVzb3J0LCBwcm9mZXNzaW9uYWwgbGlnaHRpbmcsIHNoYXJwIGZvY3VzLCBuYXR1cmFsIGNvbG9ycywgcmVhbGlzdGljIGRldGFpbCwgbW9kZXJuIGNvbXBvc2l0aW9uLCBjb21tZXJjaWFsIHVzZSBzdGFuZGFyZCwgZWRpdG9yaWFsIHN0eWxlLCB1bHRyYSBIRCwgY2xlYW4gYmFja2dyb3VuZCJ9XX0%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner&loginRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgbWFsZGl2ZXMgcmVzb3J0LCBwcm9mZXNzaW9uYWwgbGlnaHRpbmcsIHNoYXJwIGZvY3VzLCBuYXR1cmFsIGNvbG9ycywgcmVhbGlzdGljIGRldGFpbCwgbW9kZXJuIGNvbXBvc2l0aW9uLCBjb21tZXJjaWFsIHVzZSBzdGFuZGFyZCwgZWRpdG9yaWFsIHN0eWxlLCB1bHRyYSBIRCwgY2xlYW4gYmFja2dyb3VuZCJ9XX0%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner
+                        - img "Create your own maldives resort content with Canva" [ref=e427]
+                      - link [ref=e428] [cursor=pointer]:
+                        - /url: https://www.canva.com/signup?referrer=pexels&utm_source=pexels&utm_medium=partner&utm_campaign=aigc_pexelscampaign&signupRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgbWFsZGl2ZXMgcmVzb3J0LCBwcm9mZXNzaW9uYWwgbGlnaHRpbmcsIHNoYXJwIGZvY3VzLCBuYXR1cmFsIGNvbG9ycywgcmVhbGlzdGljIGRldGFpbCwgbW9kZXJuIGNvbXBvc2l0aW9uLCBjb21tZXJjaWFsIHVzZSBzdGFuZGFyZCwgZWRpdG9yaWFsIHN0eWxlLCB1bHRyYSBIRCwgY2xlYW4gYmFja2dyb3VuZCJ9XX0%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner&loginRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgbWFsZGl2ZXMgcmVzb3J0LCBwcm9mZXNzaW9uYWwgbGlnaHRpbmcsIHNoYXJwIGZvY3VzLCBuYXR1cmFsIGNvbG9ycywgcmVhbGlzdGljIGRldGFpbCwgbW9kZXJuIGNvbXBvc2l0aW9uLCBjb21tZXJjaWFsIHVzZSBzdGFuZGFyZCwgZWRpdG9yaWFsIHN0eWxlLCB1bHRyYSBIRCwgY2xlYW4gYmFja2dyb3VuZCJ9XX0%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner
+                        - img "Create your own maldives resort content with Canva" [ref=e429]
+                      - link [ref=e430] [cursor=pointer]:
+                        - /url: https://www.canva.com/signup?referrer=pexels&utm_source=pexels&utm_medium=partner&utm_campaign=aigc_pexelscampaign&signupRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgbWFsZGl2ZXMgcmVzb3J0LCBwcm9mZXNzaW9uYWwgbGlnaHRpbmcsIHNoYXJwIGZvY3VzLCBuYXR1cmFsIGNvbG9ycywgcmVhbGlzdGljIGRldGFpbCwgbW9kZXJuIGNvbXBvc2l0aW9uLCBjb21tZXJjaWFsIHVzZSBzdGFuZGFyZCwgZWRpdG9yaWFsIHN0eWxlLCB1bHRyYSBIRCwgY2xlYW4gYmFja2dyb3VuZCJ9XX0%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner&loginRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgbWFsZGl2ZXMgcmVzb3J0LCBwcm9mZXNzaW9uYWwgbGlnaHRpbmcsIHNoYXJwIGZvY3VzLCBuYXR1cmFsIGNvbG9ycywgcmVhbGlzdGljIGRldGFpbCwgbW9kZXJuIGNvbXBvc2l0aW9uLCBjb21tZXJjaWFsIHVzZSBzdGFuZGFyZCwgZWRpdG9yaWFsIHN0eWxlLCB1bHRyYSBIRCwgY2xlYW4gYmFja2dyb3VuZCJ9XX0%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner
+                        - img "Create your own maldives resort content with Canva" [ref=e431]
+                      - link [ref=e432] [cursor=pointer]:
+                        - /url: https://www.canva.com/signup?referrer=pexels&utm_source=pexels&utm_medium=partner&utm_campaign=aigc_pexelscampaign&signupRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgbWFsZGl2ZXMgcmVzb3J0LCBwcm9mZXNzaW9uYWwgbGlnaHRpbmcsIHNoYXJwIGZvY3VzLCBuYXR1cmFsIGNvbG9ycywgcmVhbGlzdGljIGRldGFpbCwgbW9kZXJuIGNvbXBvc2l0aW9uLCBjb21tZXJjaWFsIHVzZSBzdGFuZGFyZCwgZWRpdG9yaWFsIHN0eWxlLCB1bHRyYSBIRCwgY2xlYW4gYmFja2dyb3VuZCJ9XX0%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner&loginRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgbWFsZGl2ZXMgcmVzb3J0LCBwcm9mZXNzaW9uYWwgbGlnaHRpbmcsIHNoYXJwIGZvY3VzLCBuYXR1cmFsIGNvbG9ycywgcmVhbGlzdGljIGRldGFpbCwgbW9kZXJuIGNvbXBvc2l0aW9uLCBjb21tZXJjaWFsIHVzZSBzdGFuZGFyZCwgZWRpdG9yaWFsIHN0eWxlLCB1bHRyYSBIRCwgY2xlYW4gYmFja2dyb3VuZCJ9XX0%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner
+                        - img "Create your own maldives resort content with Canva" [ref=e433]
+                    - link [ref=e434] [cursor=pointer]:
+                      - /url: https://www.canva.com/signup?referrer=pexels&utm_source=pexels&utm_medium=partner&utm_campaign=aigc_pexelscampaign&signupRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgbWFsZGl2ZXMgcmVzb3J0LCBwcm9mZXNzaW9uYWwgbGlnaHRpbmcsIHNoYXJwIGZvY3VzLCBuYXR1cmFsIGNvbG9ycywgcmVhbGlzdGljIGRldGFpbCwgbW9kZXJuIGNvbXBvc2l0aW9uLCBjb21tZXJjaWFsIHVzZSBzdGFuZGFyZCwgZWRpdG9yaWFsIHN0eWxlLCB1bHRyYSBIRCwgY2xlYW4gYmFja2dyb3VuZCJ9XX0%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner&loginRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgbWFsZGl2ZXMgcmVzb3J0LCBwcm9mZXNzaW9uYWwgbGlnaHRpbmcsIHNoYXJwIGZvY3VzLCBuYXR1cmFsIGNvbG9ycywgcmVhbGlzdGljIGRldGFpbCwgbW9kZXJuIGNvbXBvc2l0aW9uLCBjb21tZXJjaWFsIHVzZSBzdGFuZGFyZCwgZWRpdG9yaWFsIHN0eWxlLCB1bHRyYSBIRCwgY2xlYW4gYmFja2dyb3VuZCJ9XX0%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner
+                      - paragraph [ref=e437]: Bring your ideas to life with Canva AI
+                    - link "Get started for free" [ref=e438] [cursor=pointer]:
+                      - /url: https://www.canva.com/signup?referrer=pexels&utm_source=pexels&utm_medium=partner&utm_campaign=aigc_pexelscampaign&signupRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgbWFsZGl2ZXMgcmVzb3J0LCBwcm9mZXNzaW9uYWwgbGlnaHRpbmcsIHNoYXJwIGZvY3VzLCBuYXR1cmFsIGNvbG9ycywgcmVhbGlzdGljIGRldGFpbCwgbW9kZXJuIGNvbXBvc2l0aW9uLCBjb21tZXJjaWFsIHVzZSBzdGFuZGFyZCwgZWRpdG9yaWFsIHN0eWxlLCB1bHRyYSBIRCwgY2xlYW4gYmFja2dyb3VuZCJ9XX0%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner&loginRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgbWFsZGl2ZXMgcmVzb3J0LCBwcm9mZXNzaW9uYWwgbGlnaHRpbmcsIHNoYXJwIGZvY3VzLCBuYXR1cmFsIGNvbG9ycywgcmVhbGlzdGljIGRldGFpbCwgbW9kZXJuIGNvbXBvc2l0aW9uLCBjb21tZXJjaWFsIHVzZSBzdGFuZGFyZCwgZWRpdG9yaWFsIHN0eWxlLCB1bHRyYSBIRCwgY2xlYW4gYmFja2dyb3VuZCJ9XX0%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner
+                  - article [ref=e444]:
+                    - link [ref=e445] [cursor=pointer]:
+                      - /url: /photo/brown-wooden-dock-on-sea-under-blue-sky-9149277/
+                      - img "Free Beautiful tropical beach with a long wooden jetty stretching into the turquoise ocean in the Maldives. Stock Photo" [ref=e446]
+                  - generic [ref=e450]:
+                    - generic [ref=e451]:
+                      - generic [ref=e452]: ‌‌S‌‌p‌‌o‌n‌‌s‌‌o‌‌‌r‌‌e‌‌‌d‌ ‌P‌‌‌h‌‌o‌‌t‌o‌s‌
+                      - link [ref=e453] [cursor=pointer]:
+                        - /url: https://www.pexels.com/k/eyJkZXN0IjoiaHR0cHM6Ly93d3cuaXN0b2NrcGhvdG8uY29tL3Bob3Rvcy9tYWxkaXZlcyUyMHJlc29ydD91dG1fc291cmNlPXBleGVscyZ1dG1fbWVkaXVtPWFmZmlsaWF0ZSZ1dG1fY2FtcGFpZ249c3BvbnNvcmVkX3Bob3RvJnV0bV9jb250ZW50PXNycF9pbmxpbmVfbG9nbyZ1dG1fdGVybT1tYWxkaXZlcyUyMHJlc29ydCIsImRhdGEiOnsiZXhwZXJpbWVudHMiOnt9LCJwYWdlX2xvY2FsZSI6ImVuLVVTIiwicGFnZSI6InNlYXJjaF9yZXN1bHRzIiwicGFnZV92YXJpYW50IjoicGhvdG9zIiwibG9jYXRpb24iOiJncmlkIiwiYWRfcGFydG5lciI6ImdldHR5IiwiYWRfZm9ybWF0IjoiaW5saW5lIiwiYWRfcGxhY2VtZW50Ijoic2VhcmNoX2dyaWQiLCJwb3NpdGlvbiI6IjEwIiwiYWRfY3JlYXRpdmUiOiJwaG90b19zZWFyY2hfNCIsImFkX2FjdGlvbiI6ImNsaWNrIiwiYWRfaW1wcmVzc2lvbl9pZCI6IjBhN2M5MWVmLTBlOTYtNGQ0NC04MjM0LTc2NzljY2Q5YmQ1OCIsIm1lZGlhX3R5cGUiOiJwaG90byIsInF1ZXJ5IjoibWFsZGl2ZXMgcmVzb3J0In19/
+                    - generic [ref=e457]:
+                      - link [ref=e458] [cursor=pointer]:
+                        - /url: https://www.pexels.com/k/eyJkZXN0IjoiaHR0cHM6Ly93d3cuaXN0b2NrcGhvdG8uY29tL3Bob3RvL2Ryb25lLXZpZXctb2YtbWFsZGl2ZXMtbHV4dXJ5LXJlc29ydC13aXRoLXBhbG0tdHJlZXMtYW5kLW9jZWFuLXZpbGxhcy1nbTIyMzY3MTU2MTktNjUxOTg3Mjk2P3V0bV9zb3VyY2U9cGV4ZWxzJnV0bV9tZWRpdW09YWZmaWxpYXRlJnV0bV9jYW1wYWlnbj1zcG9uc29yZWRfcGhvdG8mdXRtX2NvbnRlbnQ9c3JwX2lubGluZV9tZWRpYSZ1dG1fdGVybT1tYWxkaXZlcyUyMHJlc29ydCIsImRhdGEiOnsiZXhwZXJpbWVudHMiOnt9LCJwYWdlX2xvY2FsZSI6ImVuLVVTIiwicGFnZSI6InNlYXJjaF9yZXN1bHRzIiwicGFnZV92YXJpYW50IjoicGhvdG9zIiwibG9jYXRpb24iOiJncmlkIiwiYWRfcGFydG5lciI6ImdldHR5IiwiYWRfZm9ybWF0IjoiaW5saW5lIiwiYWRfcGxhY2VtZW50Ijoic2VhcmNoX2dyaWQiLCJwb3NpdGlvbiI6IjEwIiwiYWRfY3JlYXRpdmUiOiJwaG90b19zZWFyY2hfNCIsImFkX2FjdGlvbiI6ImNsaWNrIiwiYWRfaW1wcmVzc2lvbl9pZCI6IjBhN2M5MWVmLTBlOTYtNGQ0NC04MjM0LTc2NzljY2Q5YmQ1OCIsIm1lZGlhX3R5cGUiOiJwaG90byIsInF1ZXJ5IjoibWFsZGl2ZXMgcmVzb3J0In19/
+                      - link [ref=e459] [cursor=pointer]:
+                        - /url: https://www.pexels.com/k/eyJkZXN0IjoiaHR0cHM6Ly93d3cuaXN0b2NrcGhvdG8uY29tL3Bob3RvL2NvdXBsZS1pbi1sb3VuZ2Vycy1vbi1iZWFjaC1hdC1tYWxkaXZlcy1nbTY3MjQyNTc5OC0xMjMxNDA2MjM_dXRtX3NvdXJjZT1wZXhlbHMmdXRtX21lZGl1bT1hZmZpbGlhdGUmdXRtX2NhbXBhaWduPXNwb25zb3JlZF9waG90byZ1dG1fY29udGVudD1zcnBfaW5saW5lX21lZGlhJnV0bV90ZXJtPW1hbGRpdmVzJTIwcmVzb3J0IiwiZGF0YSI6eyJleHBlcmltZW50cyI6e30sInBhZ2VfbG9jYWxlIjoiZW4tVVMiLCJwYWdlIjoic2VhcmNoX3Jlc3VsdHMiLCJwYWdlX3ZhcmlhbnQiOiJwaG90b3MiLCJsb2NhdGlvbiI6ImdyaWQiLCJhZF9wYXJ0bmVyIjoiZ2V0dHkiLCJhZF9mb3JtYXQiOiJpbmxpbmUiLCJhZF9wbGFjZW1lbnQiOiJzZWFyY2hfZ3JpZCIsInBvc2l0aW9uIjoiMTAiLCJhZF9jcmVhdGl2ZSI6InBob3RvX3NlYXJjaF80IiwiYWRfYWN0aW9uIjoiY2xpY2siLCJhZF9pbXByZXNzaW9uX2lkIjoiMGE3YzkxZWYtMGU5Ni00ZDQ0LTgyMzQtNzY3OWNjZDliZDU4IiwibWVkaWFfdHlwZSI6InBob3RvIiwicXVlcnkiOiJtYWxkaXZlcyByZXNvcnQifX0/
+                      - link [ref=e460] [cursor=pointer]:
+                        - /url: https://www.pexels.com/k/eyJkZXN0IjoiaHR0cHM6Ly93d3cuaXN0b2NrcGhvdG8uY29tL3Bob3RvL2JhY2stdmlldy1vZi1hLXdvbWFuLWluLXdoaXRlLWRyZXNzLXdhbGtpbmctZG93bi1hLXBpZXItdG93YXJkcy1hLXRyb3BpY2FsLWlzbGFuZC1nbTE2ODYxMjQ0ODMtNTM3MDkwNDU1P3V0bV9zb3VyY2U9cGV4ZWxzJnV0bV9tZWRpdW09YWZmaWxpYXRlJnV0bV9jYW1wYWlnbj1zcG9uc29yZWRfcGhvdG8mdXRtX2NvbnRlbnQ9c3JwX2lubGluZV9tZWRpYSZ1dG1fdGVybT1tYWxkaXZlcyUyMHJlc29ydCIsImRhdGEiOnsiZXhwZXJpbWVudHMiOnt9LCJwYWdlX2xvY2FsZSI6ImVuLVVTIiwicGFnZSI6InNlYXJjaF9yZXN1bHRzIiwicGFnZV92YXJpYW50IjoicGhvdG9zIiwibG9jYXRpb24iOiJncmlkIiwiYWRfcGFydG5lciI6ImdldHR5IiwiYWRfZm9ybWF0IjoiaW5saW5lIiwiYWRfcGxhY2VtZW50Ijoic2VhcmNoX2dyaWQiLCJwb3NpdGlvbiI6IjEwIiwiYWRfY3JlYXRpdmUiOiJwaG90b19zZWFyY2hfNCIsImFkX2FjdGlvbiI6ImNsaWNrIiwiYWRfaW1wcmVzc2lvbl9pZCI6IjBhN2M5MWVmLTBlOTYtNGQ0NC04MjM0LTc2NzljY2Q5YmQ1OCIsIm1lZGlhX3R5cGUiOiJwaG90byIsInF1ZXJ5IjoibWFsZGl2ZXMgcmVzb3J0In19/
+                      - link [ref=e461] [cursor=pointer]:
+                        - /url: https://www.pexels.com/k/eyJkZXN0IjoiaHR0cHM6Ly93d3cuaXN0b2NrcGhvdG8uY29tL3Bob3RvL21hbGRpdmVzLWlzbGFuZC1yZXNvcnQtaW4tc3Vuc2V0LXdpdGgtdmlldy1vdmVyLWhvcml6b24tZHJvbmUtdmlldy1nbTE0NTM0NjI4MjAtNDg5NDI3MTgzP3V0bV9zb3VyY2U9cGV4ZWxzJnV0bV9tZWRpdW09YWZmaWxpYXRlJnV0bV9jYW1wYWlnbj1zcG9uc29yZWRfcGhvdG8mdXRtX2NvbnRlbnQ9c3JwX2lubGluZV9tZWRpYSZ1dG1fdGVybT1tYWxkaXZlcyUyMHJlc29ydCIsImRhdGEiOnsiZXhwZXJpbWVudHMiOnt9LCJwYWdlX2xvY2FsZSI6ImVuLVVTIiwicGFnZSI6InNlYXJjaF9yZXN1bHRzIiwicGFnZV92YXJpYW50IjoicGhvdG9zIiwibG9jYXRpb24iOiJncmlkIiwiYWRfcGFydG5lciI6ImdldHR5IiwiYWRfZm9ybWF0IjoiaW5saW5lIiwiYWRfcGxhY2VtZW50Ijoic2VhcmNoX2dyaWQiLCJwb3NpdGlvbiI6IjEwIiwiYWRfY3JlYXRpdmUiOiJwaG90b19zZWFyY2hfNCIsImFkX2FjdGlvbiI6ImNsaWNrIiwiYWRfaW1wcmVzc2lvbl9pZCI6IjBhN2M5MWVmLTBlOTYtNGQ0NC04MjM0LTc2NzljY2Q5YmQ1OCIsIm1lZGlhX3R5cGUiOiJwaG90byIsInF1ZXJ5IjoibWFsZGl2ZXMgcmVzb3J0In19/
+                    - link [ref=e462] [cursor=pointer]:
+                      - /url: https://www.pexels.com/k/eyJkZXN0IjoiaHR0cHM6Ly93d3cuaXN0b2NrcGhvdG8uY29tL3Bob3Rvcy9tYWxkaXZlcyUyMHJlc29ydD91dG1fc291cmNlPXBleGVscyZ1dG1fbWVkaXVtPWFmZmlsaWF0ZSZ1dG1fY2FtcGFpZ249c3BvbnNvcmVkX3Bob3RvJnV0bV9jb250ZW50PXNycF9pbmxpbmVfY291cG9uY29kZSZ1dG1fdGVybT1tYWxkaXZlcyUyMHJlc29ydCIsImRhdGEiOnsiZXhwZXJpbWVudHMiOnt9LCJwYWdlX2xvY2FsZSI6ImVuLVVTIiwicGFnZSI6InNlYXJjaF9yZXN1bHRzIiwicGFnZV92YXJpYW50IjoicGhvdG9zIiwibG9jYXRpb24iOiJncmlkIiwiYWRfcGFydG5lciI6ImdldHR5IiwiYWRfZm9ybWF0IjoiaW5saW5lIiwiYWRfcGxhY2VtZW50Ijoic2VhcmNoX2dyaWQiLCJwb3NpdGlvbiI6IjEwIiwiYWRfY3JlYXRpdmUiOiJwaG90b19zZWFyY2hfNCIsImFkX2FjdGlvbiI6ImNsaWNrIiwiYWRfaW1wcmVzc2lvbl9pZCI6IjBhN2M5MWVmLTBlOTYtNGQ0NC04MjM0LTc2NzljY2Q5YmQ1OCIsIm1lZGlhX3R5cGUiOiJwaG90byIsInF1ZXJ5IjoibWFsZGl2ZXMgcmVzb3J0In19/
+                      - img [ref=e465]:
+                        - generic [ref=e466]: Get 20% off with code PEXELS20 »
+                  - article [ref=e470]:
+                    - link [ref=e471] [cursor=pointer]:
+                      - /url: /photo/an-aerial-view-of-a-small-island-with-a-small-house-on-it-27099923/
+                      - img "Free Discover serenity in this aerial view of a stunning overwater bungalow amidst the turquoise waters of Maldives islands. Stock Photo" [ref=e472]
+                  - article [ref=e478]:
+                    - link [ref=e479] [cursor=pointer]:
+                      - /url: /photo/gray-and-white-house-beside-body-of-water-417144/
+                      - img "Free Serene tropical beach scene with turquoise water and thatched roof bungalows in Maldives. Stock Photo" [ref=e480]
+                - generic [ref=e483]:
+                  - article [ref=e487]:
+                    - link [ref=e488] [cursor=pointer]:
+                      - /url: /photo/sea-landscape-nature-beach-9149367/
+                      - img "Free Crystal clear waters surround a luxurious Maldives resort under a bright blue sky. Stock Photo" [ref=e489]
+                  - article [ref=e495]:
+                    - link [ref=e496] [cursor=pointer]:
+                      - /url: /photo/landscape-photography-of-beach-resort-1320686/
+                      - img "Free Explore tropical paradise with stunning overwater bungalows and crystal-clear waters in the Maldives. Stock Photo" [ref=e497]
+                  - article [ref=e503]:
+                    - link [ref=e504] [cursor=pointer]:
+                      - /url: /photo/gray-heron-standing-on-large-clear-body-of-water-1268873/
+                      - img "Free A peaceful scene of a heron by the beach with oceanfront bungalows at sunset in the Maldives. Stock Photo" [ref=e505]
+                  - article [ref=e511]:
+                    - link [ref=e512] [cursor=pointer]:
+                      - /url: /photo/bird-s-eye-view-photo-of-cabanas-1456293/
+                      - img "Free Stunning aerial shot of luxurious overwater villas in the Maldives, showcasing crystal clear turquoise waters. Stock Photo" [ref=e513]
+                  - article [ref=e519]:
+                    - link [ref=e520] [cursor=pointer]:
+                      - /url: /photo/an-aerial-view-of-a-resort-on-the-ocean-27099922/
+                      - img "Free A stunning aerial view of a tropical resort on the turquoise waters of the Maldives. Stock Photo" [ref=e521]
+                  - article [ref=e527]:
+                    - link [ref=e528] [cursor=pointer]:
+                      - /url: /photo/tropical-beach-resort-with-palms-and-dock-39592029/
+                      - img "Free Serene tropical beach view with palm trees, clear blue water, and a wooden dock leading to a resort. Stock Photo" [ref=e529]
+                  - article [ref=e535]:
+                    - link [ref=e536] [cursor=pointer]:
+                      - /url: /photo/green-palm-trees-1591366/
+                      - img "Free Scenic view of luxurious resort villas amidst palm trees and sunlight in Maldives. Stock Photo" [ref=e537]
+                  - article [ref=e543]:
+                    - link [ref=e544] [cursor=pointer]:
+                      - /url: /photo/swimming-pool-beside-a-beach-6044984/
+                      - img "Free Breathtaking aerial photo of a luxury resort in the Maldives with turquoise waters and white sandy beach. Stock Photo" [ref=e545]
+              - button "Load More" [ref=e549] [cursor=pointer]
+            - navigation [ref=e552]:
+              - generic [ref=e554]:
+                - link "1" [ref=e556]:
+                  - /url: /search/maldives%20resort/
+                - link "2" [ref=e559] [cursor=pointer]:
+                  - /url: /search/maldives%20resort/?page=2
+                - link "3" [ref=e562] [cursor=pointer]:
+                  - /url: /search/maldives%20resort/?page=3
+                - link "4" [ref=e565] [cursor=pointer]:
+                  - /url: /search/maldives%20resort/?page=4
+                - link "5" [ref=e568] [cursor=pointer]:
+                  - /url: /search/maldives%20resort/?page=5
+                - link "6" [ref=e571] [cursor=pointer]:
+                  - /url: /search/maldives%20resort/?page=6
+                - link "Next" [ref=e574] [cursor=pointer]:
+                  - /url: /search/maldives%20resort/?page=2
+    - contentinfo [ref=e578]:
+      - separator [ref=e579]
+      - generic [ref=e580]:
+        - generic [ref=e581]:
+          - heading "Where stories come together." [level=2] [ref=e582]
+          - generic [ref=e583]:
+            - link "Download on iOS" [ref=e584] [cursor=pointer]:
+              - /url: https://itunes.apple.com/us/app/pexels/id1434330413/
+            - link "Download on Android" [ref=e587] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=com.pexels.app
+          - list [ref=e590]:
+            - listitem [ref=e591]:
+              - link "Instagram" [ref=e592] [cursor=pointer]:
+                - /url: https://www.instagram.com/pexels/
+            - listitem [ref=e595]:
+              - link "Threads" [ref=e596] [cursor=pointer]:
+                - /url: https://www.threads.net/@pexels/
+            - listitem [ref=e599]:
+              - link "YouTube" [ref=e600] [cursor=pointer]:
+                - /url: https://www.youtube.com/pexelsphotos/
+            - listitem [ref=e603]:
+              - link "TikTok" [ref=e604] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@pexels/
+            - listitem [ref=e607]:
+              - link "LinkedIn" [ref=e608] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/pexels/
+            - listitem [ref=e611]:
+              - link "X" [ref=e612] [cursor=pointer]:
+                - /url: https://x.com/pexels/
+        - generic [ref=e615]:
+          - list [ref=e616]:
+            - heading "Pexels" [level=3] [ref=e617]
+            - listitem [ref=e618]:
+              - link "Free Stock Photos" [ref=e619] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e620]:
+              - link "Free Videos" [ref=e621] [cursor=pointer]:
+                - /url: /videos/
+            - listitem [ref=e622]:
+              - link "Popular searches" [ref=e623] [cursor=pointer]:
+                - /url: /popular-searches/
+            - listitem [ref=e624]:
+              - link "Collections" [ref=e625] [cursor=pointer]:
+                - /url: /discover/
+            - listitem [ref=e626]:
+              - link "Challenges" [ref=e627] [cursor=pointer]:
+                - /url: /challenges/
+            - listitem [ref=e628]:
+              - link "Leaderboard" [ref=e629] [cursor=pointer]:
+                - /url: /leaderboard/
+            - listitem [ref=e630]:
+              - link "Other plugins & apps" [ref=e631] [cursor=pointer]:
+                - /url: /pro/
+          - list [ref=e632]:
+            - heading "Company" [level=3] [ref=e633]
+            - listitem [ref=e634]:
+              - link "About" [ref=e635] [cursor=pointer]:
+                - /url: /about/
+            - listitem [ref=e636]:
+              - link "Blog" [ref=e637] [cursor=pointer]:
+                - /url: /blog/
+            - listitem [ref=e638]:
+              - link "Help Center" [ref=e639] [cursor=pointer]:
+                - /url: https://help.pexels.com/hc/en-us
+            - listitem [ref=e640]:
+              - link "Report content" [ref=e641] [cursor=pointer]:
+                - /url: /report/
+            - listitem [ref=e642]:
+              - link "Become a Hero" [ref=e643] [cursor=pointer]:
+                - /url: /hero/
+            - listitem [ref=e644]:
+              - link "Partner with Pexels" [ref=e645] [cursor=pointer]:
+                - /url: /become-a-partner/
+            - listitem [ref=e646]:
+              - link "Image & Video API" [ref=e647] [cursor=pointer]:
+                - /url: /api/
+            - listitem [ref=e648]: Sign Up
+        - list [ref=e649]:
+          - listitem [ref=e650]:
+            - heading "Free Stock Photos" [level=3] [ref=e651]
+          - listitem [ref=e652]:
+            - generic [ref=e654]:
+              - link "4K wallpaper" [ref=e656] [cursor=pointer]:
+                - /url: /search/4k%20wallpaper/
+              - link "Nature photos" [ref=e657] [cursor=pointer]:
+                - /url: /search/nature/
+              - link "Desktop wallpaper" [ref=e658] [cursor=pointer]:
+                - /url: /search/desktop%20wallpaper/
+              - link "Flower photos" [ref=e659] [cursor=pointer]:
+                - /url: /search/flowers/
+              - link "HD wallpaper" [ref=e660] [cursor=pointer]:
+                - /url: /search/hd%20wallpaper/
+              - link "Mobile wallpaper" [ref=e661] [cursor=pointer]:
+                - /url: /search/mobile%20wallpaper/
+              - link "Dark photos" [ref=e662] [cursor=pointer]:
+                - /url: /search/dark/
+              - link "Black and white photography" [ref=e663] [cursor=pointer]:
+                - /url: /search/black%20and%20white/
+              - link "Black background" [ref=e664] [cursor=pointer]:
+                - /url: /search/black%20background/
+              - link "Sunset photos" [ref=e665] [cursor=pointer]:
+                - /url: /search/sunset/
+              - link "Landscape photos" [ref=e666] [cursor=pointer]:
+                - /url: /search/landscape/
+              - link "Cat photos" [ref=e667] [cursor=pointer]:
+                - /url: /search/cat/
+      - generic [ref=e669]:
+        - generic [ref=e670]: © 2026 Pexels
+        - generic [ref=e672]:
+          - link "Terms of Use" [ref=e674] [cursor=pointer]:
+            - /url: /terms-of-service/
+          - link "Privacy Policy" [ref=e675] [cursor=pointer]:
+            - /url: /privacy-policy/
+          - link "License" [ref=e676] [cursor=pointer]:
+            - /url: /license/
+          - link "Imprint" [ref=e677] [cursor=pointer]:
+            - /url: /imprint/
+          - link "Cookies Policy" [ref=e678] [cursor=pointer]:
+            - /url: /cookies/
+          - button "Cookie Settings" [ref=e679] [cursor=pointer]
+        - button "English" [ref=e682] [cursor=pointer]
+      - separator [ref=e687]
+  - alert [ref=e688]
+  - status [ref=e689]
