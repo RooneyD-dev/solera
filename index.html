@@ -2,12 +2,83 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>SOLÉRA - Private Island Luxury Resort</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#203C35" />
+    <meta name="robots" content="index, follow" />
+    <meta
+      name="description"
+      content="SOLÉRA is a fictional ultra-luxury private island resort in the Maldives. A world apart. Entirely yours."
+    />
+    <meta property="og:site_name" content="SOLÉRA" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:title" content="SOLÉRA — A world apart. Entirely yours." />
+    <meta
+      property="og:description"
+      content="A fictional ultra-luxury private island resort in the Maldives. Five villas and residences, four restaurants, a lagoon spa and curated ocean experiences."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://solera-omega.vercel.app/images/hero-home.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://solera-omega.vercel.app/" />
+    <title>SOLÉRA — Private Island Resort, Maldives (Fictional Concept)</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://solera-omega.vercel.app/#website",
+            "url": "https://solera-omega.vercel.app/",
+            "name": "SOLÉRA",
+            "description": "A fictional ultra-luxury private island resort concept in the Maldives.",
+            "inLanguage": "en",
+            "publisher": { "@id": "https://solera-omega.vercel.app/#resort" }
+          },
+          {
+            "@type": "Resort",
+            "@id": "https://solera-omega.vercel.app/#resort",
+            "name": "SOLÉRA",
+            "alternateName": "SOLÉRA Private Island",
+            "url": "https://solera-omega.vercel.app/",
+            "description": "SOLÉRA is a fictional private island resort concept in the Maldives, created as a design and engineering demonstration. It is not a real resort and does not accept bookings.",
+            "slogan": "A world apart. Entirely yours.",
+            "disambiguatingDescription": "Fictional concept property for demonstration only. Not a real resort; no real bookings, payments or reviews.",
+            "image": [
+              "https://solera-omega.vercel.app/images/hero-home.jpg",
+              "https://solera-omega.vercel.app/images/hero-resort.jpg",
+              "https://solera-omega.vercel.app/images/hero-accommodation.jpg"
+            ],
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Fictional private island",
+              "addressCountry": "MV"
+            },
+            "amenityFeature": [
+              { "@type": "LocationFeatureSpecification", "name": "Private villas and residences with pools" },
+              { "@type": "LocationFeatureSpecification", "name": "Overwater spa and wellness pavilions" },
+              { "@type": "LocationFeatureSpecification", "name": "Four resort restaurants" },
+              { "@type": "LocationFeatureSpecification", "name": "House reef and private yacht experiences" }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <div style="font-family: Georgia, serif; background: #203c35; color: #f5f1e8; min-height: 100vh; display: grid; place-items: center; padding: 2rem; text-align: center">
+        <div>
+          <p style="letter-spacing: 0.3em; font-size: 0.75rem; text-transform: uppercase">SOLÉRA · Fictional Concept</p>
+          <h1 style="font-weight: 400; font-size: 2.5rem; margin: 1rem 0">A world apart. Entirely yours.</h1>
+          <p style="max-width: 32rem; line-height: 1.7">
+            This immersive concept experience needs JavaScript to run. SOLÉRA is a fictional private island resort
+            created for demonstration only — it does not accept real bookings.
+          </p>
+        </div>
+      </div>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

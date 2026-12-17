@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# SOLÉRA is a fictional private island resort concept created as a design demonstration.
+Sitemap: https://solera-omega.vercel.app/sitemap.xml

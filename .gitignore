@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-ssr
+.vercel
+.playwright-mcp
+*.local
+.env
+.env.*
+.DS_Store
+*.log
+*.tsbuildinfo

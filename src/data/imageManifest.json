@@ -1,0 +1,569 @@
+{
+  "hero-home": {
+    "file": "/images/hero-home.jpg",
+    "alt": "Aerial view of a tropical private-island resort ringed by a turquoise lagoon",
+    "pexelsId": "28843924",
+    "sourceUrl": "https://www.pexels.com/photo/28843924/",
+    "license": "Pexels License (free to use)"
+  },
+  "hero-resort": {
+    "file": "/images/hero-resort.jpg",
+    "alt": "Tropical island resort surrounded by turquoise water",
+    "pexelsId": "27099924",
+    "sourceUrl": "https://www.pexels.com/photo/27099924/",
+    "license": "Pexels License (free to use)"
+  },
+  "hero-accommodation": {
+    "file": "/images/hero-accommodation.jpg",
+    "alt": "Aerial view of overwater villas above a turquoise lagoon in the Maldives",
+    "pexelsId": "1456293",
+    "sourceUrl": "https://www.pexels.com/photo/1456293/",
+    "license": "Pexels License (free to use)"
+  },
+  "hero-experiences": {
+    "file": "/images/hero-experiences.jpg",
+    "alt": "Luxury yacht silhouetted against a glowing ocean sunset",
+    "pexelsId": "39242795",
+    "sourceUrl": "https://www.pexels.com/photo/39242795/",
+    "license": "Pexels License (free to use)"
+  },
+  "hero-dining": {
+    "file": "/images/hero-dining.jpg",
+    "alt": "Warmly lit dining room with tropical artwork and wicker chandeliers",
+    "pexelsId": "38700518",
+    "sourceUrl": "https://www.pexels.com/photo/38700518/",
+    "license": "Pexels License (free to use)"
+  },
+  "hero-wellness": {
+    "file": "/images/hero-wellness.jpg",
+    "alt": "Restful outdoor massage treatment beside calm water",
+    "pexelsId": "37719548",
+    "sourceUrl": "https://www.pexels.com/photo/37719548/",
+    "license": "Pexels License (free to use)"
+  },
+  "hero-destination": {
+    "file": "/images/hero-destination.jpg",
+    "alt": "Aerial view of a Maldives island resort surrounded by turquoise ocean and coral reef",
+    "pexelsId": "16064677",
+    "sourceUrl": "https://www.pexels.com/photo/16064677/",
+    "license": "Pexels License (free to use)"
+  },
+  "hero-gallery": {
+    "file": "/images/hero-gallery.jpg",
+    "alt": "Aerial shot of overwater bungalows on turquoise water",
+    "pexelsId": "1450352",
+    "sourceUrl": "https://www.pexels.com/photo/1450352/",
+    "license": "Pexels License (free to use)"
+  },
+  "hero-journal": {
+    "file": "/images/hero-journal.jpg",
+    "alt": "Heron on a quiet beach before oceanfront bungalows at sunset",
+    "pexelsId": "1268873",
+    "sourceUrl": "https://www.pexels.com/photo/1268873/",
+    "license": "Pexels License (free to use)"
+  },
+  "hero-reservations": {
+    "file": "/images/hero-reservations.jpg",
+    "alt": "Aerial view of a luxury Maldives resort with white sand and turquoise lagoon",
+    "pexelsId": "6044984",
+    "sourceUrl": "https://www.pexels.com/photo/6044984/",
+    "license": "Pexels License (free to use)"
+  },
+  "hero-contact": {
+    "file": "/images/hero-contact.jpg",
+    "alt": "Tropical island pier lined with palms above clear turquoise sea",
+    "pexelsId": "279574",
+    "sourceUrl": "https://www.pexels.com/photo/279574/",
+    "license": "Pexels License (free to use)"
+  },
+  "cta-bg": {
+    "file": "/images/cta-bg.jpg",
+    "alt": "Aerial view of a Maldives beach resort",
+    "pexelsId": "28843919",
+    "sourceUrl": "https://www.pexels.com/photo/28843919/",
+    "license": "Pexels License (free to use)"
+  },
+  "explorer-base": {
+    "file": "/images/explorer-base.jpg",
+    "alt": "Aerial photograph of a tropical island",
+    "pexelsId": "4118275",
+    "sourceUrl": "https://www.pexels.com/photo/4118275/",
+    "license": "Pexels License (free to use)"
+  },
+  "island-overview": {
+    "file": "/images/island-overview.jpg",
+    "alt": "Resort villas among palm trees in warm island sunlight",
+    "pexelsId": "1591366",
+    "sourceUrl": "https://www.pexels.com/photo/1591366/",
+    "license": "Pexels License (free to use)"
+  },
+  "villa-ocean-1": {
+    "file": "/images/villa-ocean-1.jpg",
+    "alt": "Infinity pool overlooking the ocean at a luxury Maldives resort",
+    "pexelsId": "1268871",
+    "sourceUrl": "https://www.pexels.com/photo/1268871/",
+    "license": "Pexels License (free to use)"
+  },
+  "villa-ocean-2": {
+    "file": "/images/villa-ocean-2.jpg",
+    "alt": "Modern living room with ocean view and warm timber finishes",
+    "pexelsId": "12720684",
+    "sourceUrl": "https://www.pexels.com/photo/12720684/",
+    "license": "Pexels License (free to use)"
+  },
+  "villa-ocean-3": {
+    "file": "/images/villa-ocean-3.jpg",
+    "alt": "Sunrise view from an oceanfront villa in the Maldives",
+    "pexelsId": "28843956",
+    "sourceUrl": "https://www.pexels.com/photo/28843956/",
+    "license": "Pexels License (free to use)"
+  },
+  "villa-ocean-4": {
+    "file": "/images/villa-ocean-4.jpg",
+    "alt": "Seaside lounge seating overlooking turquoise water",
+    "pexelsId": "12720666",
+    "sourceUrl": "https://www.pexels.com/photo/12720666/",
+    "license": "Pexels License (free to use)"
+  },
+  "villa-beach-1": {
+    "file": "/images/villa-beach-1.jpg",
+    "alt": "Modern beachside villa with private pool and sun deck",
+    "pexelsId": "40808313",
+    "sourceUrl": "https://www.pexels.com/photo/40808313/",
+    "license": "Pexels License (free to use)"
+  },
+  "villa-beach-2": {
+    "file": "/images/villa-beach-2.jpg",
+    "alt": "Tropical villa with private pool steps from the beach",
+    "pexelsId": "2476632",
+    "sourceUrl": "https://www.pexels.com/photo/2476632/",
+    "license": "Pexels License (free to use)"
+  },
+  "villa-beach-3": {
+    "file": "/images/villa-beach-3.jpg",
+    "alt": "Beachfront pool framed by palms at Ifuru Island, Maldives",
+    "pexelsId": "28542403",
+    "sourceUrl": "https://www.pexels.com/photo/28542403/",
+    "license": "Pexels License (free to use)"
+  },
+  "villa-beach-4": {
+    "file": "/images/villa-beach-4.jpg",
+    "alt": "Tropical villa by the sea with an infinity pool",
+    "pexelsId": "3320508",
+    "sourceUrl": "https://www.pexels.com/photo/3320508/",
+    "license": "Pexels License (free to use)"
+  },
+  "villa-overwater-1": {
+    "file": "/images/villa-overwater-1.jpg",
+    "alt": "Idyllic overwater bungalow surrounded by turquoise water and palms in the Maldives",
+    "pexelsId": "9149402",
+    "sourceUrl": "https://www.pexels.com/photo/9149402/",
+    "license": "Pexels License (free to use)"
+  },
+  "villa-overwater-2": {
+    "file": "/images/villa-overwater-2.jpg",
+    "alt": "Overwater villa terrace above crystal-clear Maldivian water",
+    "pexelsId": "374549",
+    "sourceUrl": "https://www.pexels.com/photo/374549/",
+    "license": "Pexels License (free to use)"
+  },
+  "villa-overwater-3": {
+    "file": "/images/villa-overwater-3.jpg",
+    "alt": "Overwater bungalows on a calm turquoise lagoon with a heron on the deck",
+    "pexelsId": "39592033",
+    "sourceUrl": "https://www.pexels.com/photo/39592033/",
+    "license": "Pexels License (free to use)"
+  },
+  "villa-overwater-4": {
+    "file": "/images/villa-overwater-4.jpg",
+    "alt": "Thatched overwater bungalows on turquoise water under a clear blue sky",
+    "pexelsId": "9394274",
+    "sourceUrl": "https://www.pexels.com/photo/9394274/",
+    "license": "Pexels License (free to use)"
+  },
+  "villa-sunset-1": {
+    "file": "/images/villa-sunset-1.jpg",
+    "alt": "Elegant Maldives overwater villa with infinity pool and ocean view",
+    "pexelsId": "12431670",
+    "sourceUrl": "https://www.pexels.com/photo/12431670/",
+    "license": "Pexels License (free to use)"
+  },
+  "villa-sunset-2": {
+    "file": "/images/villa-sunset-2.jpg",
+    "alt": "Golden-hour view of a wooden deck by the sea in the Maldives",
+    "pexelsId": "2548565",
+    "sourceUrl": "https://www.pexels.com/photo/2548565/",
+    "license": "Pexels License (free to use)"
+  },
+  "villa-sunset-3": {
+    "file": "/images/villa-sunset-3.jpg",
+    "alt": "Couple relaxing at a tropical resort beside an infinity pool",
+    "pexelsId": "3320509",
+    "sourceUrl": "https://www.pexels.com/photo/3320509/",
+    "license": "Pexels License (free to use)"
+  },
+  "villa-sunset-4": {
+    "file": "/images/villa-sunset-4.jpg",
+    "alt": "Timber deck and infinity pool overlooking the sea",
+    "pexelsId": "7137664",
+    "sourceUrl": "https://www.pexels.com/photo/7137664/",
+    "license": "Pexels License (free to use)"
+  },
+  "villa-island-1": {
+    "file": "/images/villa-island-1.jpg",
+    "alt": "Aerial view of a luxury villa with a swimming pool over the Maldives lagoon",
+    "pexelsId": "1198838",
+    "sourceUrl": "https://www.pexels.com/photo/1198838/",
+    "license": "Pexels License (free to use)"
+  },
+  "villa-island-2": {
+    "file": "/images/villa-island-2.jpg",
+    "alt": "Coastal view of a modern pool framed by palms beside a sandy beach",
+    "pexelsId": "34359836",
+    "sourceUrl": "https://www.pexels.com/photo/34359836/",
+    "license": "Pexels License (free to use)"
+  },
+  "villa-island-3": {
+    "file": "/images/villa-island-3.jpg",
+    "alt": "Luxury resort villas among palms in warm sunlight",
+    "pexelsId": "1591366",
+    "sourceUrl": "https://www.pexels.com/photo/1591366/",
+    "license": "Pexels License (free to use)"
+  },
+  "villa-island-4": {
+    "file": "/images/villa-island-4.jpg",
+    "alt": "Aerial view of water villas encircling a turquoise lagoon and island",
+    "pexelsId": "30037393",
+    "sourceUrl": "https://www.pexels.com/photo/30037393/",
+    "license": "Pexels License (free to use)"
+  },
+  "exp-yacht-2": {
+    "file": "/images/exp-yacht-2.jpg",
+    "alt": "Yacht deck at sunset in clear tropical water",
+    "pexelsId": "1167023",
+    "sourceUrl": "https://www.pexels.com/photo/1167023/",
+    "license": "Pexels License (free to use)"
+  },
+  "exp-sunset-1": {
+    "file": "/images/exp-sunset-1.jpg",
+    "alt": "Luxury yacht cruising calm water during sunset",
+    "pexelsId": "14011948",
+    "sourceUrl": "https://www.pexels.com/photo/14011948/",
+    "license": "Pexels License (free to use)"
+  },
+  "exp-snorkel-1": {
+    "file": "/images/exp-snorkel-1.jpg",
+    "alt": "Snorkeler exploring clear turquoise water in the Maldives",
+    "pexelsId": "29594597",
+    "sourceUrl": "https://www.pexels.com/photo/29594597/",
+    "license": "Pexels License (free to use)"
+  },
+  "exp-snorkel-2": {
+    "file": "/images/exp-snorkel-2.jpg",
+    "alt": "Snorkeler standing in turquoise lagoon water with mask and flippers",
+    "pexelsId": "4747783",
+    "sourceUrl": "https://www.pexels.com/photo/4747783/",
+    "license": "Pexels License (free to use)"
+  },
+  "exp-snorkel-3": {
+    "file": "/images/exp-snorkel-3.jpg",
+    "alt": "Snorkeler swimming among stingrays and reef sharks in the Maldives",
+    "pexelsId": "40635936",
+    "sourceUrl": "https://www.pexels.com/photo/40635936/",
+    "license": "Pexels License (free to use)"
+  },
+  "exp-dive-1": {
+    "file": "/images/exp-dive-1.jpg",
+    "alt": "Scuba diver gliding through vibrant underwater marine life",
+    "pexelsId": "4766962",
+    "sourceUrl": "https://www.pexels.com/photo/4766962/",
+    "license": "Pexels License (free to use)"
+  },
+  "exp-dive-2": {
+    "file": "/images/exp-dive-2.jpg",
+    "alt": "Vibrant coral reef in the Maldives teeming with fish",
+    "pexelsId": "4973961",
+    "sourceUrl": "https://www.pexels.com/photo/4973961/",
+    "license": "Pexels License (free to use)"
+  },
+  "exp-dive-3": {
+    "file": "/images/exp-dive-3.jpg",
+    "alt": "Scuba diver navigating colourful coral formations",
+    "pexelsId": "8029908",
+    "sourceUrl": "https://www.pexels.com/photo/8029908/",
+    "license": "Pexels License (free to use)"
+  },
+  "exp-island-1": {
+    "file": "/images/exp-island-1.jpg",
+    "alt": "White sandy beach with a leaning palm tree in the Maldives",
+    "pexelsId": "31875072",
+    "sourceUrl": "https://www.pexels.com/photo/31875072/",
+    "license": "Pexels License (free to use)"
+  },
+  "exp-island-2": {
+    "file": "/images/exp-island-2.jpg",
+    "alt": "Wooden jetty stretching into turquoise water from a tropical Maldives beach",
+    "pexelsId": "9149277",
+    "sourceUrl": "https://www.pexels.com/photo/9149277/",
+    "license": "Pexels License (free to use)"
+  },
+  "exp-island-3": {
+    "file": "/images/exp-island-3.jpg",
+    "alt": "Palm trees framing a bright turquoise shoreline in Fuvahmulah, Maldives",
+    "pexelsId": "31343388",
+    "sourceUrl": "https://www.pexels.com/photo/31343388/",
+    "license": "Pexels License (free to use)"
+  },
+  "exp-water-1": {
+    "file": "/images/exp-water-1.jpg",
+    "alt": "Speedboat passing overwater villas in the Maldives",
+    "pexelsId": "36661715",
+    "sourceUrl": "https://www.pexels.com/photo/36661715/",
+    "license": "Pexels License (free to use)"
+  },
+  "exp-water-2": {
+    "file": "/images/exp-water-2.jpg",
+    "alt": "Aerial view of two swimmers in turquoise lagoon water",
+    "pexelsId": "9394655",
+    "sourceUrl": "https://www.pexels.com/photo/9394655/",
+    "license": "Pexels License (free to use)"
+  },
+  "exp-water-3": {
+    "file": "/images/exp-water-3.jpg",
+    "alt": "Swimmer in flippers gliding through clear blue water",
+    "pexelsId": "4747788",
+    "sourceUrl": "https://www.pexels.com/photo/4747788/",
+    "license": "Pexels License (free to use)"
+  },
+  "exp-celebrate-1": {
+    "file": "/images/exp-celebrate-1.jpg",
+    "alt": "Private open-air dining tables under a thatched roof",
+    "pexelsId": "8633813",
+    "sourceUrl": "https://www.pexels.com/photo/8633813/",
+    "license": "Pexels License (free to use)"
+  },
+  "exp-culture-1": {
+    "file": "/images/exp-culture-1.jpg",
+    "alt": "Palm tree leaning over turquoise water in Male, Maldives",
+    "pexelsId": "32434814",
+    "sourceUrl": "https://www.pexels.com/photo/32434814/",
+    "license": "Pexels License (free to use)"
+  },
+  "exp-culture-2": {
+    "file": "/images/exp-culture-2.jpg",
+    "alt": "Leaning palms over a quiet tropical beach",
+    "pexelsId": "8711555",
+    "sourceUrl": "https://www.pexels.com/photo/8711555/",
+    "license": "Pexels License (free to use)"
+  },
+  "exp-culture-3": {
+    "file": "/images/exp-culture-3.jpg",
+    "alt": "Tropical beach with a leaning palm and turquoise ocean",
+    "pexelsId": "39633371",
+    "sourceUrl": "https://www.pexels.com/photo/39633371/",
+    "license": "Pexels License (free to use)"
+  },
+  "dining-aurel-1": {
+    "file": "/images/dining-aurel-1.jpg",
+    "alt": "Artfully plated gourmet seafood dish",
+    "pexelsId": "22994309",
+    "sourceUrl": "https://www.pexels.com/photo/22994309/",
+    "license": "Pexels License (free to use)"
+  },
+  "dining-aurel-2": {
+    "file": "/images/dining-aurel-2.jpg",
+    "alt": "Elegant bamboo-toned restaurant interior with warm timber furniture",
+    "pexelsId": "6875317",
+    "sourceUrl": "https://www.pexels.com/photo/6875317/",
+    "license": "Pexels License (free to use)"
+  },
+  "dining-aurel-3": {
+    "file": "/images/dining-aurel-3.jpg",
+    "alt": "Seafood dish with mussels in vibrant orange sauce",
+    "pexelsId": "20802711",
+    "sourceUrl": "https://www.pexels.com/photo/20802711/",
+    "license": "Pexels License (free to use)"
+  },
+  "dining-aurel-4": {
+    "file": "/images/dining-aurel-4.jpg",
+    "alt": "Gourmet appetiser elegantly plated on white porcelain",
+    "pexelsId": "23644633",
+    "sourceUrl": "https://www.pexels.com/photo/23644633/",
+    "license": "Pexels License (free to use)"
+  },
+  "dining-tide-1": {
+    "file": "/images/dining-tide-1.jpg",
+    "alt": "Open-air restaurant with natural timber furniture in tropical sunlight",
+    "pexelsId": "16771749",
+    "sourceUrl": "https://www.pexels.com/photo/16771749/",
+    "license": "Pexels License (free to use)"
+  },
+  "dining-tide-2": {
+    "file": "/images/dining-tide-2.jpg",
+    "alt": "Gourmet meal elegantly plated with vegetables and sauce",
+    "pexelsId": "1327393",
+    "sourceUrl": "https://www.pexels.com/photo/1327393/",
+    "license": "Pexels License (free to use)"
+  },
+  "dining-tide-3": {
+    "file": "/images/dining-tide-3.jpg",
+    "alt": "Bright restaurant interior with wooden furniture and lush plants",
+    "pexelsId": "19647375",
+    "sourceUrl": "https://www.pexels.com/photo/19647375/",
+    "license": "Pexels License (free to use)"
+  },
+  "dining-tide-4": {
+    "file": "/images/dining-tide-4.jpg",
+    "alt": "Gourmet plated dish with rich sauce and garnishes",
+    "pexelsId": "8194817",
+    "sourceUrl": "https://www.pexels.com/photo/8194817/",
+    "license": "Pexels License (free to use)"
+  },
+  "dining-palm-1": {
+    "file": "/images/dining-palm-1.jpg",
+    "alt": "Lush tropical restaurant interior with warm lighting and greenery",
+    "pexelsId": "5607958",
+    "sourceUrl": "https://www.pexels.com/photo/5607958/",
+    "license": "Pexels License (free to use)"
+  },
+  "dining-palm-2": {
+    "file": "/images/dining-palm-2.jpg",
+    "alt": "Cosy seating nook surrounded by tropical plants",
+    "pexelsId": "32225876",
+    "sourceUrl": "https://www.pexels.com/photo/32225876/",
+    "license": "Pexels License (free to use)"
+  },
+  "dining-palm-3": {
+    "file": "/images/dining-palm-3.jpg",
+    "alt": "Modern dining table with timber chairs and houseplants",
+    "pexelsId": "2451264",
+    "sourceUrl": "https://www.pexels.com/photo/2451264/",
+    "license": "Pexels License (free to use)"
+  },
+  "dining-palm-4": {
+    "file": "/images/dining-palm-4.jpg",
+    "alt": "Tropical mural behind a timber dining setting with plants",
+    "pexelsId": "40495403",
+    "sourceUrl": "https://www.pexels.com/photo/40495403/",
+    "license": "Pexels License (free to use)"
+  },
+  "dining-cellar-1": {
+    "file": "/images/dining-cellar-1.jpg",
+    "alt": "Intimate timber dining room with warm lighting and tropical plants",
+    "pexelsId": "32276402",
+    "sourceUrl": "https://www.pexels.com/photo/32276402/",
+    "license": "Pexels License (free to use)"
+  },
+  "dining-cellar-2": {
+    "file": "/images/dining-cellar-2.jpg",
+    "alt": "Plates of dishes and glasses of wine on a wooden table",
+    "pexelsId": "7627408",
+    "sourceUrl": "https://www.pexels.com/photo/7627408/",
+    "license": "Pexels License (free to use)"
+  },
+  "wellness-spa-1": {
+    "file": "/images/wellness-spa-1.jpg",
+    "alt": "Soothing massage therapy in a tranquil spa setting",
+    "pexelsId": "19641817",
+    "sourceUrl": "https://www.pexels.com/photo/19641817/",
+    "license": "Pexels License (free to use)"
+  },
+  "wellness-spa-2": {
+    "file": "/images/wellness-spa-2.jpg",
+    "alt": "Therapist giving a relaxing back massage in a serene spa",
+    "pexelsId": "4599396",
+    "sourceUrl": "https://www.pexels.com/photo/4599396/",
+    "license": "Pexels License (free to use)"
+  },
+  "wellness-spa-3": {
+    "file": "/images/wellness-spa-3.jpg",
+    "alt": "Spa massage with essential oils for relaxation",
+    "pexelsId": "6628606",
+    "sourceUrl": "https://www.pexels.com/photo/6628606/",
+    "license": "Pexels License (free to use)"
+  },
+  "wellness-spa-4": {
+    "file": "/images/wellness-spa-4.jpg",
+    "alt": "Guest receiving a calming neck massage in a spa",
+    "pexelsId": "19666192",
+    "sourceUrl": "https://www.pexels.com/photo/19666192/",
+    "license": "Pexels License (free to use)"
+  },
+  "wellness-yoga-1": {
+    "file": "/images/wellness-yoga-1.jpg",
+    "alt": "Woman practising yoga on the beach at sunrise beside gentle waves",
+    "pexelsId": "4811133",
+    "sourceUrl": "https://www.pexels.com/photo/4811133/",
+    "license": "Pexels License (free to use)"
+  },
+  "wellness-yoga-2": {
+    "file": "/images/wellness-yoga-2.jpg",
+    "alt": "Silhouette of a woman in a yoga pose on a beach at sunrise",
+    "pexelsId": "13894711",
+    "sourceUrl": "https://www.pexels.com/photo/13894711/",
+    "license": "Pexels License (free to use)"
+  },
+  "wellness-yoga-3": {
+    "file": "/images/wellness-yoga-3.jpg",
+    "alt": "Woman practising yoga on the sand at sunrise",
+    "pexelsId": "5928335",
+    "sourceUrl": "https://www.pexels.com/photo/5928335/",
+    "license": "Pexels License (free to use)"
+  },
+  "wellness-yoga-4": {
+    "file": "/images/wellness-yoga-4.jpg",
+    "alt": "Beach yoga and meditation at sunset",
+    "pexelsId": "14252564",
+    "sourceUrl": "https://www.pexels.com/photo/14252564/",
+    "license": "Pexels License (free to use)"
+  },
+  "journal-slow-living": {
+    "file": "/images/journal-slow-living.jpg",
+    "alt": "Serene tropical beach with palms, clear ocean and soft sand",
+    "pexelsId": "28281016",
+    "sourceUrl": "https://www.pexels.com/photo/28281016/",
+    "license": "Pexels License (free to use)"
+  },
+  "journal-architecture": {
+    "file": "/images/journal-architecture.jpg",
+    "alt": "Aerial view of an overwater bungalow on a turquoise lagoon",
+    "pexelsId": "27099923",
+    "sourceUrl": "https://www.pexels.com/photo/27099923/",
+    "license": "Pexels License (free to use)"
+  },
+  "journal-reef": {
+    "file": "/images/journal-reef.jpg",
+    "alt": "Vibrant tropical fish swimming through a coral reef in clear blue water",
+    "pexelsId": "5805482",
+    "sourceUrl": "https://www.pexels.com/photo/5805482/",
+    "license": "Pexels License (free to use)"
+  },
+  "journal-wellness": {
+    "file": "/images/journal-wellness.jpg",
+    "alt": "Silhouette of a woman practising yoga on a jetty at sunrise",
+    "pexelsId": "18187122",
+    "sourceUrl": "https://www.pexels.com/photo/18187122/",
+    "license": "Pexels License (free to use)"
+  },
+  "journal-dining": {
+    "file": "/images/journal-dining.jpg",
+    "alt": "Exquisite plated vegetarian dish with herbs on a rustic plate",
+    "pexelsId": "27774175",
+    "sourceUrl": "https://www.pexels.com/photo/27774175/",
+    "license": "Pexels License (free to use)"
+  },
+  "journal-arrival": {
+    "file": "/images/journal-arrival.jpg",
+    "alt": "Seaplane docked at a waterfront under clear blue skies in the Maldives",
+    "pexelsId": "15883559",
+    "sourceUrl": "https://www.pexels.com/photo/15883559/",
+    "license": "Pexels License (free to use)"
+  },
+  "journal-travel": {
+    "file": "/images/journal-travel.jpg",
+    "alt": "Aerial view of Maldivian islands seen from a seaplane",
+    "pexelsId": "1456296",
+    "sourceUrl": "https://www.pexels.com/photo/1456296/",
+    "license": "Pexels License (free to use)"
+  }
+}
